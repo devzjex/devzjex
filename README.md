@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Code editor and terminal introducing devzjex, Full-stack Developer" />
+<img src="assets/banner-code.svg" width="100%" alt="Code editor and terminal introducing devzjex, Full-stack Developer" />
 
 # Hi, I'm devzjex 👋
 
