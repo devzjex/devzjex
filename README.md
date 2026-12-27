@@ -1,6 +1,6 @@
-<img src="assets/banner-code.svg" width="100%" alt="Code editor and terminal introducing devzjex, Full-stack Developer" />
+<img src="assets/banner-zjex.svg" width="100%" alt="Code editor and terminal introducing zjex, Full-stack Developer" />
 
-# Hi, I'm devzjex 👋
+# Hi, I'm zjex 👋
 
 **Full-stack Developer.** I build web applications end to end, from database and API to user interface.
 
