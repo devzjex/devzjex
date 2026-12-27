@@ -1,21 +1,42 @@
-<img src="assets/banner.svg" width="100%" alt="devzjex, Full-stack Developer. Web applications end to end: database, API and user interface." />
+<img src="assets/banner.svg" width="100%" alt="Code editor and terminal introducing devzjex, Full-stack Developer" />
 
 # Hi, I'm devzjex 👋
 
-**Full-stack Developer** from Vietnam. I build web applications end to end, from database and API to user interface.
+**Full-stack Developer.** I build web applications end to end, from database and API to user interface.
 
 ## Tech stack
 
-| | |
-|---|---|
-| **Frontend** | <img src="https://skillicons.dev/icons?i=ts,js,react,redux,vite" height="40" alt="TypeScript, JavaScript, React, Redux, Vite" /><br />TypeScript, JavaScript, React, Redux, Ant Design, Vite |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,java,spring" height="40" alt="NestJS, Node.js, Express, Java, Spring Boot" /><br />NestJS, Node.js, Express, Java, Spring Boot |
-| **Database** | <img src="https://skillicons.dev/icons?i=mysql,mongodb" height="40" alt="MySQL, MongoDB" /><br />MySQL, MongoDB |
-| **Tools** | <img src="https://skillicons.dev/icons?i=docker,git" height="40" alt="Docker, Git" /><br />Docker, Git, Playwright, n8n |
-
-## Featured projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| [Finance-App](https://github.com/devzjex/Finance-App) | Personal income and expense tracker | React, NestJS, TypeORM, MySQL |
-| [shop-repair-motorbike-update](https://github.com/devzjex/shop-repair-motorbike-update) | Motorbike repair shop management | React, Ant Design, Spring Boot |
+<table>
+  <tr>
+    <th align="left">Frontend</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind" height="40" alt="" />
+      <img src="assets/shadcn-ui.svg" height="40" alt="" />
+      <img src="https://skillicons.dev/icons?i=redux,vite" height="40" alt="" /><br />
+      TypeScript, JavaScript, React, Next.js, Tailwind CSS, shadcn/ui, Redux, Vite, Ant Design
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Backend</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,java,spring" height="40" alt="" /><br />
+      NestJS, Node.js, Express, Java, Spring Boot
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Database</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="" />
+      <img src="assets/sql-server.svg" height="40" alt="" />
+      <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="" /><br />
+      MySQL, SQL Server, MongoDB
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Tools</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,git" height="40" alt="" /><br />
+      Docker, Git, n8n
+    </td>
+  </tr>
+</table>
