@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="devzjex, Full-stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#13233b"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#8fb3d9" opacity=".16"/></pattern>
+    <clipPath id="r"><rect width="1200" height="360" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <rect width="8" height="360" fill="#38bdf8"/>
+    <g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
+      <text x="72" y="142" font-size="72" font-weight="700" fill="#f8fafc">devzjex</text>
+      <text x="74" y="194" font-size="31" font-weight="600" fill="#38bdf8">Full-stack Developer</text>
+      <text x="74" y="240" font-size="21" fill="#b6c5d8">Web applications end to end:</text>
+      <text x="74" y="270" font-size="21" fill="#b6c5d8">database, API and user interface.</text>
+    </g>
+    <g transform="translate(650 50)">
+      <rect width="478" height="260" rx="14" fill="#0a101c" stroke="#2b3e5a"/>
+      <path d="M0 42H478" stroke="#2b3e5a"/>
+      <circle cx="24" cy="21" r="6" fill="#f87171"/><circle cx="44" cy="21" r="6" fill="#fbbf24"/><circle cx="64" cy="21" r="6" fill="#34d399"/>
+      <g font-family="Consolas,'SFMono-Regular',Menlo,'Liberation Mono',monospace" font-size="18" xml:space="preserve">
+        <text x="94" y="27" font-size="15" fill="#7f93ad">developer.ts</text>
+        <text x="26" y="78" fill="#e2e8f0"><tspan fill="#c4a7fa">const</tspan> developer = {</text>
+        <text x="48" y="108" fill="#e2e8f0">frontend: [<tspan fill="#86efac">'React'</tspan>, <tspan fill="#86efac">'TypeScript'</tspan>],</text>
+        <text x="48" y="138" fill="#e2e8f0">backend: [<tspan fill="#86efac">'NestJS'</tspan>, <tspan fill="#86efac">'Spring Boot'</tspan>],</text>
+        <text x="48" y="168" fill="#e2e8f0">database: [<tspan fill="#86efac">'MySQL'</tspan>, <tspan fill="#86efac">'MongoDB'</tspan>],</text>
+        <text x="48" y="198" fill="#e2e8f0">location: <tspan fill="#86efac">'Vietnam'</tspan>,</text>
+        <text x="26" y="228" fill="#e2e8f0">};</text>
+      </g>
+    </g>
+  </g>
+</svg>
